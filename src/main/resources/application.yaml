@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: spring-cloud-gate-way
+
+
+  cloud:
+    gateway:
+      routes:
+        - id: hello-service-route
+          uri: http://localhost:8907
+          predicates:
